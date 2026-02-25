@@ -1,0 +1,13 @@
+﻿using Microsoft.EntityFrameworkCore;
+
+namespace BizSecureDemo_23180231.Models
+{
+    public class AppUser
+    {
+        public int Id { get; set; }
+        public string Email { get; set; } = "";
+        public string PasswordHash { get; set; } = "";
+
+
+    }
+}
