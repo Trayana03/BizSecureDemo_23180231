@@ -8,6 +8,7 @@ namespace BizSecureDemo_23180231.Models
         public string Email { get; set; } = "";
         public string PasswordHash { get; set; } = "";
 
-
+        public int? FailedLogins { get; set; }
+        public DateTime? LockoutUntilUtc { get; set; }
     }
 }
